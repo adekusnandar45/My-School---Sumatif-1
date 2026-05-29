@@ -1,0 +1,6 @@
+{
+  "name": "Media Pembelajaran My School",
+  "description": "Aplikasi media pembelajaran interaktif Bahasa Inggris materi My School untuk kelas III SD.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
